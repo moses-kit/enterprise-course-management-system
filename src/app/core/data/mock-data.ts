@@ -25,7 +25,7 @@ export const INSTRUCTORS: Instructor[] = [
     id: "i1",
     name: "Dr. Sarah Chen",
     title: "Senior Software Architect",
-    avatar: "/instructors/instructor-1.jpg",
+    avatar: "/instructors/instructor-1.png",
     rating: 4.9,
     studentCount: 184200,
     courseCount: 12,
@@ -35,7 +35,7 @@ export const INSTRUCTORS: Instructor[] = [
     id: "i2",
     name: "Marcus Johnson",
     title: "Lead Data Scientist",
-    avatar: "/instructors/instructor-2.jpg",
+    avatar: "/instructors/instructor-2.png",
     rating: 4.8,
     studentCount: 142800,
     courseCount: 9,
@@ -45,7 +45,7 @@ export const INSTRUCTORS: Instructor[] = [
     id: "i3",
     name: "Aisha Patel",
     title: "Product Design Director",
-    avatar: "/instructors/instructor-3.jpg",
+    avatar: "/instructors/instructor-3.png",
     rating: 4.9,
     studentCount: 98600,
     courseCount: 7,
@@ -55,7 +55,7 @@ export const INSTRUCTORS: Instructor[] = [
     id: "i4",
     name: "David Okoro",
     title: "Cloud Solutions Expert",
-    avatar: "/instructors/instructor-4.jpg",
+    avatar: "/instructors/instructor-4.png",
     rating: 4.7,
     studentCount: 76400,
     courseCount: 11,
@@ -96,9 +96,9 @@ function buildModules() {
 }
 
 const REVIEWS = [
-  { id: "r1", studentName: "Emily Roberts", avatar: "/students/student-1.jpg", rating: 5, date: "2 weeks ago", comment: "Absolutely fantastic course. The instructor explains complex topics in a way that's easy to follow." },
-  { id: "r2", studentName: "James Wilson", avatar: "/students/student-2.jpg", rating: 5, date: "1 month ago", comment: "Best investment in my career. The projects are practical and relevant to real-world work." },
-  { id: "r3", studentName: "Lin Mei", avatar: "/students/student-3.jpg", rating: 4, date: "1 month ago", comment: "Great content overall. Would love even more deep-dive examples in the advanced section." },
+  { id: "r1", studentName: "Emily Roberts", avatar: "/students/student-1.png", rating: 5, date: "2 weeks ago", comment: "Absolutely fantastic course. The instructor explains complex topics in a way that's easy to follow." },
+  { id: "r2", studentName: "James Wilson", avatar: "/students/student-2.png", rating: 5, date: "1 month ago", comment: "Best investment in my career. The projects are practical and relevant to real-world work." },
+  { id: "r3", studentName: "Lin Mei", avatar: "/students/student-3.png", rating: 4, date: "1 month ago", comment: "Great content overall. Would love even more deep-dive examples in the advanced section." },
 ];
 
 const courseSeeds: Array<Partial<Course> & { title: string; category: string; price: number; instructor: Instructor }> = [
@@ -136,7 +136,7 @@ export const COURSES: Course[] = courseSeeds.map((seed, idx) => {
     studentCount: 8400 + idx * 2310,
     duration: `${12 + idx} hours`,
     lessonCount: 42 + idx * 3,
-    thumbnail: `/courses/course-${(idx % 8) + 1}.jpg`,
+    thumbnail: `/courses/course-${(idx % 8) + 1}.png`,
     instructor: seed.instructor,
     modules: buildModules(),
     requirements: [
@@ -158,9 +158,9 @@ export const COURSES: Course[] = courseSeeds.map((seed, idx) => {
 });
 
 export const BLOG_POSTS: BlogPost[] = [
-  { id: "b1", title: "10 Skills Every Developer Needs in 2026", excerpt: "The tech landscape evolves fast. Here are the skills that will keep you competitive and in demand.", author: "Sarah Chen", authorAvatar: "/instructors/instructor-1.jpg", date: "Dec 18, 2025", category: "Career", image: "/blog/blog-1.jpg", readTime: "6 min read" },
-  { id: "b2", title: "How AI Is Transforming Online Education", excerpt: "From personalized learning paths to instant feedback, AI is reshaping how we learn.", author: "Marcus Johnson", authorAvatar: "/instructors/instructor-2.jpg", date: "Dec 12, 2025", category: "Technology", image: "/blog/blog-2.jpg", readTime: "8 min read" },
-  { id: "b3", title: "Building a Learning Culture in Your Organization", excerpt: "Continuous learning is a competitive advantage. Here's how to make it stick.", author: "Aisha Patel", authorAvatar: "/instructors/instructor-3.jpg", date: "Dec 5, 2025", category: "Business", image: "/blog/blog-3.jpg", readTime: "5 min read" },
+  { id: "b1", title: "10 Skills Every Developer Needs in 2026", excerpt: "The tech landscape evolves fast. Here are the skills that will keep you competitive and in demand.", author: "Sarah Chen", authorAvatar: "/instructors/instructor-1.jpg", date: "Dec 18, 2025", category: "Career", image: "/blog/blog-1.png", readTime: "6 min read" },
+  { id: "b2", title: "How AI Is Transforming Online Education", excerpt: "From personalized learning paths to instant feedback, AI is reshaping how we learn.", author: "Marcus Johnson", authorAvatar: "/instructors/instructor-2.png", date: "Dec 12, 2025", category: "Technology", image: "/blog/blog-2.png", readTime: "8 min read" },
+  { id: "b3", title: "Building a Learning Culture in Your Organization", excerpt: "Continuous learning is a competitive advantage. Here's how to make it stick.", author: "Aisha Patel", authorAvatar: "/instructors/instructor-3.png", date: "Dec 5, 2025", category: "Business", image: "/blog/blog-3.png", readTime: "5 min read" },
 ];
 
 export const PRICING_PLANS: PricingPlan[] = [
