@@ -10,7 +10,7 @@ import { IconComponent } from "../../shared/components/icon.component";
     <div class="flex min-h-screen">
       <!-- Brand panel -->
       <div class="relative hidden w-1/2 flex-col justify-between overflow-hidden bg-secondary p-12 text-secondary-foreground lg:flex">
-        <img src="/auth/auth-bg.jpg" alt="" class="absolute inset-0 h-full w-full object-cover opacity-20" />
+        <img src="/auth/auth-bg.png" alt="" class="absolute inset-0 h-full w-full object-cover opacity-20" />
         <div class="relative">
           <a routerLink="/" class="flex items-center gap-2">
             <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground">
@@ -26,7 +26,7 @@ import { IconComponent } from "../../shared/components/icon.component";
             powerful, and built for scale.
           </p>
           <div class="mt-6 flex items-center gap-3">
-            <img src="/instructors/instructor-3.jpg" alt="Aisha Patel" class="h-11 w-11 rounded-full object-cover" />
+            <img src="/instructors/instructor-3.png" alt="Aisha Patel" class="h-11 w-11 rounded-full object-cover" />
             <div>
               <p class="font-semibold">Aisha Patel</p>
               <p class="text-sm text-secondary-foreground/70">L&D Director, Global Corp</p>

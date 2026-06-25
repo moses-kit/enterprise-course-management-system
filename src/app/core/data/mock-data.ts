@@ -158,7 +158,7 @@ export const COURSES: Course[] = courseSeeds.map((seed, idx) => {
 });
 
 export const BLOG_POSTS: BlogPost[] = [
-  { id: "b1", title: "10 Skills Every Developer Needs in 2026", excerpt: "The tech landscape evolves fast. Here are the skills that will keep you competitive and in demand.", author: "Sarah Chen", authorAvatar: "/instructors/instructor-1.jpg", date: "Dec 18, 2025", category: "Career", image: "/blog/blog-1.png", readTime: "6 min read" },
+  { id: "b1", title: "10 Skills Every Developer Needs in 2026", excerpt: "The tech landscape evolves fast. Here are the skills that will keep you competitive and in demand.", author: "Sarah Chen", authorAvatar: "/instructors/instructor-1.png", date: "Dec 18, 2025", category: "Career", image: "/blog/blog-1.png", readTime: "6 min read" },
   { id: "b2", title: "How AI Is Transforming Online Education", excerpt: "From personalized learning paths to instant feedback, AI is reshaping how we learn.", author: "Marcus Johnson", authorAvatar: "/instructors/instructor-2.png", date: "Dec 12, 2025", category: "Technology", image: "/blog/blog-2.png", readTime: "8 min read" },
   { id: "b3", title: "Building a Learning Culture in Your Organization", excerpt: "Continuous learning is a competitive advantage. Here's how to make it stick.", author: "Aisha Patel", authorAvatar: "/instructors/instructor-3.png", date: "Dec 5, 2025", category: "Business", image: "/blog/blog-3.png", readTime: "5 min read" },
 ];
